@@ -1,0 +1,1 @@
+README.md를 읽고, 이 해커톤 레포에 fizzbuzz.py 를 하나 만들어줘 (1~50 출력, 표준 fizzbuzz). 그리고 git add fizzbuzz.py && git commit -m 'feat: add fizzbuzz demo' 실행해.
